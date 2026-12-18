@@ -104,3 +104,9 @@
 **Independent verification:** Compared CodeZero's findings against the latest implementation. Some findings were outdated because validation, deletion checks and additional unit tests had already been implemented.
 
 **Outcome:** Established a final improvement checklist and prioritised submission readiness over unnecessary feature expansion.
+
+
+
+## Application Screenshot
+
+![ServiceMap Dashboard](screenshots/servicemap-dashboard.png)
